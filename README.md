@@ -1,7 +1,7 @@
 # Python Programming Practical Submission
 
-- **Name:** Rishabh Kumar Sharma
-- **Roll Number:** RU-25-11170
+- **Name:** Sheikh Arman Hussain
+- **Roll Number:** RU-25-11347
 
 ## Attempted Programs
 - **Unit 1:** 1.1, 1.2
